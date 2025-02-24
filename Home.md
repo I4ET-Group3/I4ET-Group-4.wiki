@@ -1,19 +1,36 @@
-<html>
-<body>
-<!--StartFragment--><h1 data-pm-slice="1 1 []"><span>HYBRID SHIP PROPULSION SYSTEM POWER MANAGEMENT AND HEALTH MONITORING</span></h1><h2><span>Authors:</span></h2><ul data-spread="false"><li><p><span><strong>Abazuonu Emmanuel</strong></span></p></li><li><p><span><strong>Abidul Md Islam</strong></span></p></li><li><p><span><strong>Andres Toala</strong></span></p></li></ul><div><hr></div><h2><span><strong>Overview and Problem Statement</strong></span></h2><p><span>The development of marine vessel engines has seen significant advancements, focusing on fuel efficiency, emission reduction, and performance enhancement. One major trend is the shift towards </span><span><strong>hybrid propulsion systems</strong></span><span> that integrate traditional internal combustion engines with electric motors. However, the </span><span><strong>complex coupling</strong></span><span> of these systems requires a </span><span><strong>power management, monitoring, and predictive maintenance system</strong></span><span> that leverages </span><span><strong>IoT sensors and data analysis</strong></span><span> to:</span></p><ul data-spread="false"><li><p><span>Monitor engine health in real-time.</span></p></li><li><p><span>Predict potential failures before they occur.</span></p></li><li><p><span>Optimize maintenance schedules.</span></p></li></ul><p><span>This integration of </span><span><strong>digital technologies</strong></span><span> not only reduces vessel downtime but also extends the engine's service life, leading to enhanced operational efficiency and sustainability.</span></p><div><hr></div><h2><span><strong>Objectives</strong></span></h2><ol data-spread="false" start="1"><li><p><span><strong>Real-time Monitoring</strong></span><span> of:</span></p><ul data-spread="false"><li><p><span>Speed, temperature, and vibrations of the </span><span><strong>electric motor</strong></span><span>.</span></p></li><li><p><span>Temperature and smoke levels in the </span><span><strong>Battery Energy Storage System (BESS)</strong></span><span> and </span><span><strong>active cooling system</strong></span><span>.</span></p></li></ul></li><li><p><span><strong>Activation of Fire Detection and Extinguishing System</strong></span><span> in BESS to prevent thermal runaway.</span></p></li></ol><div><hr></div><h2><span><strong>Methodology</strong></span></h2><h3><span><strong>Electric Propulsion System</strong></span></h3><ul data-spread="false"><li><p><span>The system consists of an </span><span><strong>electric motor powered by a lithium battery system (BESS)</strong></span><span>.</span></p></li><li><p><span>A </span><span><strong>control system</strong></span><span> monitors the battery's </span><span><strong>State of Charge (SoC)</strong></span><span> and will trigger a </span><span><strong>propulsion slowdown</strong></span><span> when battery levels are critically low.</span></p></li><li><p><span>This feature prevents sudden loss of propulsion and allows a seamless transition to the </span><span><strong>combustion propulsion system</strong></span><span>.</span></p></li></ul><h3><span><strong>Monitoring System</strong></span></h3><ul data-spread="false"><li><p><span>The system </span><span><strong>records and analyzes</strong></span><span>:</span></p><ul data-spread="false"><li><p><span><strong>Speed, vibrations, and temperature</strong></span><span> of the electric motor and propulsion shaft.</span></p></li><li><p><span><strong>Infrared temperature readings</strong></span><span> of the bearings to detect shaft misalignment issues.</span></p></li></ul></li><li><p><span><strong>Vibration sensors</strong></span><span> detect shaft deterioration that could affect propulsion efficiency.</span></p></li><li><p><span>The </span><span><strong>BESS temperature sensor</strong></span><span> triggers a </span><span><strong>cooling system (fan)</strong></span><span> when temperature exceeds safe operating limits.</span></p></li><li><p><span>The </span><span><strong>fire detection system</strong></span><span> activates the </span><span><strong>extinguishing mechanism</strong></span><span> if smoke or excessive heat is detected.</span></p></li></ul><div><hr></div><h2><span><strong>Materials &amp; Components</strong></span></h2>
-Component | Function
--- | --
-DC Motor with Encoder | Simulates the electric propulsion motor
-Hall Effect Sensor | Measures motor RPM
-Motor Driver (L298N) | Controls motor speed and direction
-Infrared Temperature Sensor (MLX90614) | Measures temperature in the motor bearings and BESS
-Vibration Sensor (SW-420) | Detects mechanical vibration anomalies
-Cooling Fan (12V or 5V) | Regulates battery temperature
-Arduino UNO | Main microcontroller for data acquisition and control
-Breadboard & Wires | Electrical connections
-Buzzer & LED Lights | Alerts for overheating or smoke detection
-Relay | Controls fan and extinguishing system activation
+# HYBRID SHIP PROPULSION SYSTEM POWER MANAGEMENT AND HEALTH MONITORING
 
-<div><hr></div><h2><span><strong>Future Improvements</strong></span></h2><ul data-spread="false"><li><p><span><strong></span></p></li><li><p><span><strong>Machine Learning Algorithms</strong></span><span> for predictive maintenance.</span></p></li><li><p><span><strong>Wireless Communication (LoRa, Wi-Fi, 4G/5G)</strong></span><span> for real-time alerts.</span></p></li><li><p><span><strong>Enhanced Fire Suppression System</strong></span><span> using automated CO₂ or water mist suppression.</span></p></li></ul><div><hr></div><h2><span><strong>Conclusion</strong></span></h2><p><span>This </span><span><strong>IoT-based hybrid ship propulsion monitoring system</strong></span><span> enhances safety, efficiency, and reliability by detecting </span><span><strong>early warning signs of engine failure, vibration misalignment, and fire hazards</strong></span><span> in real-time. By implementing </span><span><strong>smart sensors, automated controls, and predictive analytics</strong></span><span>, this project significantly improves </span><span><strong>power management and maintenance</strong></span><span> in modern hybrid marine propulsion systems.</span></p><!--EndFragment-->
-</body>
-</html>
+## Authors
+- **Abazuonu Emmanuel**
+- **Abidul Md Islam**
+- **Andres Toala**
+
+## Overview and Problem Statement
+The development of engines for marine vessels has seen significant advances, focusing primarily on improving fuel efficiency, reducing emissions, and enhancing overall performance. One major trend is the shift towards hybrid propulsion systems that combine traditional internal combustion engines with electric motors. The coupling of these systems is complex and requires a management, monitoring, and predictive maintenance system that uses sensors and data analysis to monitor engine health in real-time, predicting potential failures before they occur and optimizing maintenance schedules. This integration of digital technologies such as IoT not only reduces downtime but also extends the engine's service life.
+
+## Objectives
+1. Monitor in real-time the speed, temperature, and vibrations of the electric engine.
+2. Monitor in real-time the temperature and smoke of the Battery Energy Storage System (BESS) and active cooling system.
+3. Activate fire detection and extinguishing system in BESS.
+
+## Methodology
+The electric propulsion system consists of an electric motor powered by a lithium battery system. The control system will send a signal when the batteries are about to "run out" and will cause the engine to slow down before shutting off. This will prevent loss of propulsion and give time to switch to the combustion propulsion system.
+
+The monitoring system consists of recording speed, vibrations, and temperature in the electric motor and the propulsion shaft. These measurements will help determine if there are vibration problems that affect the deterioration of the propulsion shaft and the motor. Infrared temperature measurements in the bearing will help determine if there is a problem with the shaft alignment, since the friction of the shaft with the bearing will cause friction and an increase in temperature.
+
+On the other hand, the battery system (BESS) is monitored with a temperature sensor that will activate the cooling system (fan) in case the permitted temperature increases.
+
+## Materials
+1. DC motor with encoder
+2. Hall effect sensor to measure RPM
+3. Motor driver L298N
+4. Infrared Temperature sensor MLX90614
+5. Vibration Sensor SW-420
+6. Fan 12V or 5V
+7. ESP822
+8. Breadboard
+9. Wires
+10. Buzzer LED lights
+11. Relay
+
+
