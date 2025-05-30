@@ -3,7 +3,7 @@
 
 ---
 
-## ⚙️ Features
+##  Features
 
 - 🔥 Fire detection logging  
 - 💨 Smoke level recording  
